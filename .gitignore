@@ -1,0 +1,13 @@
+# bu dosya, Claude API anahtarınızı ve diğer yapılandırma ayarlarını saklamak için kullanılır ve githuba gönderilmez. Claude API anahtarınızı güvenli bir şekilde saklamak için bu dosyayı kullanabilirsiniz.
+
+# Sanal ortam klasorunu ignore et
+venv/
+
+# API anahtarlarini ve gizli bilgileri saklamak icin .env dosyasini ignore et
+.env 
+
+# Python tarafindan olusturulan gecici dosyalari ignore et
+__pycache__/
+*.pyc
+
+.streamlit/secrets.toml

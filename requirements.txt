@@ -1,0 +1,15 @@
+langchain 
+langchain-anthropic
+langchain-community 
+langchain-text-splitters # elimizdeki metni bölmek icin
+langchain-huggingface # buradan embedding modeli indirecegiz
+sentence-transformers # embedding modelini bununla kullanacagiz
+python-dotenv
+pydantic
+faiss-cpu # bu da bizim vektör database'imiz olacak
+langgraph # bu da bizim RAG ve Graph'i birlestirecek olan framework
+anthropic # bu ise Claude modelini kullanmak icin gerekli
+streamlit
+requests 
+fastapi
+uvicorn
