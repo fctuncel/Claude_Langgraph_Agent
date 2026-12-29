@@ -1,7 +1,7 @@
 # Bu dosyanin amaci, elimizdeki metin koleksiyonunu alıp onu vektörlere dönüştürerek FAISS üzerinde saklamak ve daha sonra benzerlik araması yapmak için gerekli araçları sağlamaktır. Bu araçlar, belirli bir metin koleksiyonunu alıp, onu vektörlere dönüştürerek FAISS üzerinde saklamak ve daha sonra benzerlik araması yapmak için kullanılabilir.
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_huggingface import HuggingFaceEndpointEmbeddings
 from langchain_community.vectorstores import FAISS
 
 from app.data.knowledge_documents import KNOWLEDGE_DOCUMENTS
@@ -15,7 +15,7 @@ text_splitter = RecursiveCharacterTextSplitter(
 chunks = text_splitter.split_documents(KNOWLEDGE_DOCUMENTS)
 
 # asagida embedding modelini kullanarak vektörleri oluştur ve FAISS üzerinde sakla.
-embedding_model = HuggingFaceEmbeddings(
+embedding_model = HuggingFaceEndpointEmbeddings(
     model_name="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 )
 # asagidaki satirda: chunks'lari embedding modelini kullanarak vektörlere dönüştür ve FAISS üzerinde sakla.
