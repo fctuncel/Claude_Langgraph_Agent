@@ -16,7 +16,7 @@ chunks = text_splitter.split_documents(KNOWLEDGE_DOCUMENTS)
 
 # asagida embedding modelini kullanarak vektörleri oluştur ve FAISS üzerinde sakla.
 embedding_model = HuggingFaceEndpointEmbeddings(
-    model_name="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 )
 # asagidaki satirda: chunks'lari embedding modelini kullanarak vektörlere dönüştür ve FAISS üzerinde sakla.
 vector_store = FAISS.from_documents(
