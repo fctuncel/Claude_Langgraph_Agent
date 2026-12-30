@@ -11,3 +11,4 @@ anthropic # bu ise Claude modelini kullanmak icin gerekli
 requests 
 fastapi 
 uvicorn
+rank-bm25
