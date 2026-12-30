@@ -1,7 +1,7 @@
 import streamlit as st
 import requests 
 
-API_URL = st.secrets["API URL"] # "http://127.0.0.1:8000/analyze"
+API_URL = st.secrets["API_URL"] # "http://127.0.0.1:8000/analyze"
 
 st.set_page_config(page_title="Multi Agent Customer Support", layout="wide")
 
